@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "☕ Coffee Shop Analytics - Activity 04"
+  site-url: "https://yourusername.github.io/act_04"
+  description: "Interactive coffee shop sales dashboard for CS301"
+  
+  navbar:
+    title: "☕ Coffee Analytics Portfolio"
+    left:
+      - href: index.qmd
+        text: "🏠 Home"
+      - href: src/interactive_coffee_dashboard.qmd
+        text: "📊 Interactive Dashboard"
+      - href: src/analysis_portfolio.qmd
+        text: "📈 Portfolio Analysis"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: true
+    code-summary: "View Code"
